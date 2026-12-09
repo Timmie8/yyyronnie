@@ -2,7 +2,7 @@
   {
     "ticker": "MLM",
     "aiScore": 53.0,
-    "technicalScore": 48.0,
+    "technicalScore": 44.0,
     "analysisScore": 53,
     "sentiment": "Neutral",
     "date": "5"
@@ -10,7 +10,7 @@
   {
     "ticker": "IRTC",
     "aiScore": 47.0,
-    "technicalScore": 20.0,
+    "technicalScore": 38.0,
     "analysisScore": 55,
     "sentiment": "Neutral",
     "date": "55"
@@ -18,7 +18,7 @@
   {
     "ticker": "FMX",
     "aiScore": 41.0,
-    "technicalScore": 48.0,
+    "technicalScore": 47.0,
     "analysisScore": 22,
     "sentiment": "Bearish",
     "date": "22"
@@ -50,7 +50,7 @@
   {
     "ticker": "ZETA",
     "aiScore": 58.0,
-    "technicalScore": 58.0,
+    "technicalScore": 64.0,
     "analysisScore": 54,
     "sentiment": "Neutral",
     "date": "11"
@@ -58,7 +58,7 @@
   {
     "ticker": "IRD",
     "aiScore": 46.0,
-    "technicalScore": 9.0,
+    "technicalScore": 13.0,
     "analysisScore": 66,
     "sentiment": "Neutral",
     "date": "31"
@@ -74,7 +74,7 @@
   {
     "ticker": "LADR",
     "aiScore": 63.0,
-    "technicalScore": 54.0,
+    "technicalScore": 51.0,
     "analysisScore": 79,
     "sentiment": "Bullish",
     "date": "79"
@@ -90,7 +90,7 @@
   {
     "ticker": "FOX",
     "aiScore": 50.0,
-    "technicalScore": 48.0,
+    "technicalScore": 49.0,
     "analysisScore": 18,
     "sentiment": "Bearish",
     "date": "18"
@@ -106,7 +106,7 @@
   {
     "ticker": "PRAX",
     "aiScore": 53.0,
-    "technicalScore": 56.0,
+    "technicalScore": 49.0,
     "analysisScore": 60,
     "sentiment": "Neutral",
     "date": "9"
@@ -122,7 +122,7 @@
   {
     "ticker": "AA",
     "aiScore": 74.0,
-    "technicalScore": 47.0,
+    "technicalScore": 42.0,
     "analysisScore": 42,
     "sentiment": "Neutral",
     "date": "64"
@@ -130,7 +130,7 @@
   {
     "ticker": "ELAN",
     "aiScore": 44.0,
-    "technicalScore": 63.0,
+    "technicalScore": 62.0,
     "analysisScore": 76,
     "sentiment": "Bullish",
     "date": "4"
@@ -146,7 +146,7 @@
   {
     "ticker": "PLD",
     "aiScore": 78.0,
-    "technicalScore": 57.0,
+    "technicalScore": 31.0,
     "analysisScore": 52,
     "sentiment": "Neutral",
     "date": "40"
@@ -162,7 +162,7 @@
   {
     "ticker": "NOW",
     "aiScore": 60.0,
-    "technicalScore": 33.0,
+    "technicalScore": 35.0,
     "analysisScore": 30,
     "sentiment": "Neutral",
     "date": "53"
@@ -170,7 +170,7 @@
   {
     "ticker": "TWLO",
     "aiScore": 78.0,
-    "technicalScore": 54.0,
+    "technicalScore": 51.0,
     "analysisScore": 39,
     "sentiment": "Neutral",
     "date": "50"
