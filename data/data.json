@@ -10,7 +10,7 @@
   {
     "ticker": "IRTC",
     "aiScore": 46.0,
-    "technicalScore": 44.0,
+    "technicalScore": 41.0,
     "analysisScore": 62,
     "sentiment": "Neutral",
     "date": "7"
@@ -18,7 +18,7 @@
   {
     "ticker": "FMX",
     "aiScore": 42.0,
-    "technicalScore": 32.0,
+    "technicalScore": 31.0,
     "analysisScore": 26,
     "sentiment": "Bearish",
     "date": "26"
@@ -26,7 +26,7 @@
   {
     "ticker": "GEF",
     "aiScore": 61.0,
-    "technicalScore": 52.0,
+    "technicalScore": 47.0,
     "analysisScore": 9,
     "sentiment": "Bearish",
     "date": "69"
@@ -50,7 +50,7 @@
   {
     "ticker": "ZETA",
     "aiScore": 48.0,
-    "technicalScore": 63.0,
+    "technicalScore": 69.0,
     "analysisScore": 61,
     "sentiment": "Neutral",
     "date": "4"
@@ -58,7 +58,7 @@
   {
     "ticker": "IRD",
     "aiScore": 39.0,
-    "technicalScore": 41.0,
+    "technicalScore": 42.0,
     "analysisScore": null,
     "sentiment": "Onbekend",
     "date": "7"
@@ -66,7 +66,7 @@
   {
     "ticker": "CPRI",
     "aiScore": 40.0,
-    "technicalScore": 40.0,
+    "technicalScore": 28.0,
     "analysisScore": 25,
     "sentiment": "Bearish",
     "date": "25"
@@ -74,7 +74,7 @@
   {
     "ticker": "LADR",
     "aiScore": 46.0,
-    "technicalScore": 47.0,
+    "technicalScore": 52.0,
     "analysisScore": 59,
     "sentiment": "Neutral",
     "date": "3"
@@ -90,7 +90,7 @@
   {
     "ticker": "FOX",
     "aiScore": 48.0,
-    "technicalScore": 43.0,
+    "technicalScore": 42.0,
     "analysisScore": 20,
     "sentiment": "Bearish",
     "date": "20"
@@ -98,7 +98,7 @@
   {
     "ticker": "SMTC",
     "aiScore": 60.0,
-    "technicalScore": 43.0,
+    "technicalScore": 48.0,
     "analysisScore": 18,
     "sentiment": "Bearish",
     "date": "18"
@@ -106,7 +106,7 @@
   {
     "ticker": "PRAX",
     "aiScore": 38.0,
-    "technicalScore": 44.0,
+    "technicalScore": 46.0,
     "analysisScore": 53,
     "sentiment": "Neutral",
     "date": "10"
@@ -122,7 +122,7 @@
   {
     "ticker": "AA",
     "aiScore": 58.0,
-    "technicalScore": 34.0,
+    "technicalScore": 32.0,
     "analysisScore": 45,
     "sentiment": "Neutral",
     "date": "48"
@@ -130,7 +130,7 @@
   {
     "ticker": "ELAN",
     "aiScore": 47.0,
-    "technicalScore": 46.0,
+    "technicalScore": 45.0,
     "analysisScore": 19,
     "sentiment": "Bearish",
     "date": "19"
@@ -138,7 +138,7 @@
   {
     "ticker": "SPGI",
     "aiScore": 58.0,
-    "technicalScore": 32.0,
+    "technicalScore": 50.0,
     "analysisScore": 48,
     "sentiment": "Neutral",
     "date": "14"
@@ -146,7 +146,7 @@
   {
     "ticker": "PLD",
     "aiScore": 72.0,
-    "technicalScore": 55.0,
+    "technicalScore": 45.0,
     "analysisScore": 59,
     "sentiment": "Neutral",
     "date": "14"
@@ -162,7 +162,7 @@
   {
     "ticker": "NOW",
     "aiScore": 65.0,
-    "technicalScore": 36.0,
+    "technicalScore": 35.0,
     "analysisScore": 33,
     "sentiment": "Neutral",
     "date": "52"
@@ -170,7 +170,7 @@
   {
     "ticker": "TWLO",
     "aiScore": 54.0,
-    "technicalScore": 35.0,
+    "technicalScore": 36.0,
     "analysisScore": 40,
     "sentiment": "Neutral",
     "date": "50"
