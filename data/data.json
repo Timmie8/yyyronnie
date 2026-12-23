@@ -21,15 +21,15 @@
     "technicalScore": 35.0,
     "analysisScore": 42,
     "sentiment": "Neutral",
-    "date": "39"
+    "date": "38"
   },
   {
     "ticker": "GEF",
-    "aiScore": 63.0,
+    "aiScore": 68.0,
     "technicalScore": 52.0,
-    "analysisScore": 21,
+    "analysisScore": 22,
     "sentiment": "Bearish",
-    "date": "85"
+    "date": "86"
   },
   {
     "ticker": "CAVA",
@@ -65,11 +65,11 @@
   },
   {
     "ticker": "CPRI",
-    "aiScore": 50.0,
+    "aiScore": 53.0,
     "technicalScore": 41.0,
-    "analysisScore": 32,
-    "sentiment": "Neutral",
-    "date": "57"
+    "analysisScore": null,
+    "sentiment": "Onbekend",
+    "date": "56"
   },
   {
     "ticker": "LADR",
@@ -81,19 +81,19 @@
   },
   {
     "ticker": "MBLY",
-    "aiScore": 49.0,
+    "aiScore": 50.0,
     "technicalScore": 202.0,
-    "analysisScore": 47,
+    "analysisScore": 46,
     "sentiment": "Neutral",
     "date": "05/29/26 01:20"
   },
   {
     "ticker": "FOX",
-    "aiScore": 44.0,
+    "aiScore": 46.0,
     "technicalScore": 54.0,
-    "analysisScore": 67,
+    "analysisScore": 65,
     "sentiment": "Neutral",
-    "date": "10"
+    "date": "13"
   },
   {
     "ticker": "SMTC",
@@ -115,17 +115,17 @@
     "ticker": "EIKN",
     "aiScore": 48.0,
     "technicalScore": 202.0,
-    "analysisScore": 49,
+    "analysisScore": 51,
     "sentiment": "Neutral",
     "date": "05/28/26 21:47"
   },
   {
     "ticker": "AA",
-    "aiScore": 60.0,
+    "aiScore": 55.0,
     "technicalScore": 40.0,
     "analysisScore": 48,
     "sentiment": "Neutral",
-    "date": "64"
+    "date": "62"
   },
   {
     "ticker": "ELAN",
@@ -177,9 +177,9 @@
   },
   {
     "ticker": "HNGE",
-    "aiScore": 67.0,
+    "aiScore": 68.0,
     "technicalScore": 202.0,
-    "analysisScore": 67,
+    "analysisScore": 66,
     "sentiment": "Neutral",
     "date": "05/29/26 00:10"
   }
