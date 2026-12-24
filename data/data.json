@@ -5,37 +5,37 @@
     "technicalScore": 50.0,
     "analysisScore": 61,
     "sentiment": "Neutral",
-    "date": "1"
-  },
-  {
-    "ticker": "IRTC",
-    "aiScore": 43.0,
-    "technicalScore": 53.0,
-    "analysisScore": 69,
-    "sentiment": "Neutral",
     "date": "2"
   },
   {
+    "ticker": "IRTC",
+    "aiScore": 42.0,
+    "technicalScore": 53.0,
+    "analysisScore": null,
+    "sentiment": "Onbekend",
+    "date": "1"
+  },
+  {
     "ticker": "FMX",
-    "aiScore": 43.0,
+    "aiScore": 44.0,
     "technicalScore": 34.0,
-    "analysisScore": 42,
+    "analysisScore": 43,
     "sentiment": "Neutral",
-    "date": "38"
+    "date": "41"
   },
   {
     "ticker": "GEF",
-    "aiScore": 68.0,
+    "aiScore": 71.0,
     "technicalScore": 53.0,
-    "analysisScore": 22,
-    "sentiment": "Bearish",
-    "date": "86"
+    "analysisScore": 20,
+    "sentiment": "Bullish",
+    "date": "90"
   },
   {
     "ticker": "CAVA",
-    "aiScore": 48.0,
+    "aiScore": 55.0,
     "technicalScore": 202.0,
-    "analysisScore": 48,
+    "analysisScore": 44,
     "sentiment": "Neutral",
     "date": "N/A"
   },
@@ -49,65 +49,65 @@
   },
   {
     "ticker": "ZETA",
-    "aiScore": 63.0,
+    "aiScore": 62.0,
     "technicalScore": 59.0,
-    "analysisScore": 19,
+    "analysisScore": 16,
     "sentiment": "Bearish",
-    "date": "19"
+    "date": "16"
   },
   {
     "ticker": "IRD",
-    "aiScore": 45.0,
+    "aiScore": 44.0,
     "technicalScore": 36.0,
-    "analysisScore": 68,
-    "sentiment": "Neutral",
-    "date": "15"
+    "analysisScore": 16,
+    "sentiment": "Bearish",
+    "date": "16"
   },
   {
     "ticker": "CPRI",
     "aiScore": 53.0,
     "technicalScore": 42.0,
-    "analysisScore": null,
-    "sentiment": "Onbekend",
-    "date": "56"
+    "analysisScore": 30,
+    "sentiment": "Neutral",
+    "date": "57"
   },
   {
     "ticker": "LADR",
-    "aiScore": 50.0,
+    "aiScore": 49.0,
     "technicalScore": 48.0,
-    "analysisScore": 63,
+    "analysisScore": 64,
     "sentiment": "Neutral",
-    "date": "8"
+    "date": "7"
   },
   {
     "ticker": "MBLY",
-    "aiScore": 39.0,
+    "aiScore": 38.0,
     "technicalScore": 202.0,
-    "analysisScore": 46,
+    "analysisScore": 48,
     "sentiment": "Neutral",
     "date": "05/29/26 01:20"
   },
   {
     "ticker": "FOX",
-    "aiScore": 46.0,
+    "aiScore": 44.0,
     "technicalScore": 52.0,
-    "analysisScore": 65,
+    "analysisScore": 68,
     "sentiment": "Neutral",
-    "date": "13"
+    "date": "12"
   },
   {
     "ticker": "SMTC",
-    "aiScore": 71.0,
+    "aiScore": 73.0,
     "technicalScore": 37.0,
-    "analysisScore": 53,
-    "sentiment": "Neutral",
-    "date": "42"
+    "analysisScore": 85,
+    "sentiment": "Bullish",
+    "date": "85"
   },
   {
     "ticker": "PRAX",
     "aiScore": 35.0,
     "technicalScore": 56.0,
-    "analysisScore": 48,
+    "analysisScore": 47,
     "sentiment": "Neutral",
     "date": "3"
   },
@@ -115,17 +115,17 @@
     "ticker": "EIKN",
     "aiScore": 48.0,
     "technicalScore": 202.0,
-    "analysisScore": 51,
+    "analysisScore": 52,
     "sentiment": "Neutral",
     "date": "05/28/26 21:47"
   },
   {
     "ticker": "AA",
-    "aiScore": 55.0,
+    "aiScore": 58.0,
     "technicalScore": 40.0,
-    "analysisScore": 48,
+    "analysisScore": 47,
     "sentiment": "Neutral",
-    "date": "62"
+    "date": "64"
   },
   {
     "ticker": "ELAN",
@@ -137,47 +137,47 @@
   },
   {
     "ticker": "SPGI",
-    "aiScore": 59.0,
+    "aiScore": 60.0,
     "technicalScore": 51.0,
-    "analysisScore": 18,
+    "analysisScore": 20,
     "sentiment": "Bearish",
-    "date": "18"
+    "date": "20"
   },
   {
     "ticker": "PLD",
-    "aiScore": 74.0,
+    "aiScore": 75.0,
     "technicalScore": 29.0,
-    "analysisScore": 66,
-    "sentiment": "Neutral",
-    "date": "32"
+    "analysisScore": 17,
+    "sentiment": "Bearish",
+    "date": "17"
   },
   {
     "ticker": "CON",
     "aiScore": 71.0,
     "technicalScore": 202.0,
-    "analysisScore": 65,
+    "analysisScore": 66,
     "sentiment": "Neutral",
     "date": "05/29/26 00:17"
   },
   {
     "ticker": "NOW",
-    "aiScore": 59.0,
+    "aiScore": 55.0,
     "technicalScore": 44.0,
-    "analysisScore": 73,
-    "sentiment": "Bullish",
-    "date": "73"
+    "analysisScore": 37,
+    "sentiment": "Neutral",
+    "date": "62"
   },
   {
     "ticker": "TWLO",
-    "aiScore": 68.0,
+    "aiScore": 69.0,
     "technicalScore": 36.0,
-    "analysisScore": 41,
+    "analysisScore": 43,
     "sentiment": "Neutral",
-    "date": "56"
+    "date": "52"
   },
   {
     "ticker": "HNGE",
-    "aiScore": 68.0,
+    "aiScore": 69.0,
     "technicalScore": 202.0,
     "analysisScore": 66,
     "sentiment": "Neutral",
