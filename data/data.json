@@ -81,7 +81,7 @@
   },
   {
     "ticker": "MBLY",
-    "aiScore": 38.0,
+    "aiScore": 39.0,
     "technicalScore": 202.0,
     "analysisScore": 48,
     "sentiment": "Neutral",
@@ -97,11 +97,11 @@
   },
   {
     "ticker": "SMTC",
-    "aiScore": 73.0,
-    "technicalScore": 61.0,
-    "analysisScore": 85,
-    "sentiment": "Bullish",
-    "date": "85"
+    "aiScore": 72.0,
+    "technicalScore": 62.0,
+    "analysisScore": 49,
+    "sentiment": "Neutral",
+    "date": "89"
   },
   {
     "ticker": "PRAX",
@@ -170,7 +170,7 @@
   {
     "ticker": "TWLO",
     "aiScore": 69.0,
-    "technicalScore": 33.0,
+    "technicalScore": 36.0,
     "analysisScore": 43,
     "sentiment": "Neutral",
     "date": "61"
