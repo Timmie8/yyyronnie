@@ -9,7 +9,7 @@
   },
   {
     "ticker": "IRTC",
-    "aiScore": 41.0,
+    "aiScore": 40.0,
     "technicalScore": 48.0,
     "analysisScore": 64,
     "sentiment": "Neutral",
@@ -17,11 +17,11 @@
   },
   {
     "ticker": "FMX",
-    "aiScore": 46.0,
+    "aiScore": 45.0,
     "technicalScore": 63.0,
     "analysisScore": 36,
     "sentiment": "Neutral",
-    "date": "87"
+    "date": "86"
   },
   {
     "ticker": "GEF",
@@ -33,7 +33,7 @@
   },
   {
     "ticker": "CAVA",
-    "aiScore": 59.0,
+    "aiScore": 58.0,
     "technicalScore": 202.0,
     "analysisScore": 41,
     "sentiment": "Neutral",
@@ -129,11 +129,11 @@
   },
   {
     "ticker": "ELAN",
-    "aiScore": 50.0,
+    "aiScore": 46.0,
     "technicalScore": 44.0,
     "analysisScore": 39,
     "sentiment": "Neutral",
-    "date": "44"
+    "date": "41"
   },
   {
     "ticker": "SPGI",
@@ -161,11 +161,11 @@
   },
   {
     "ticker": "NOW",
-    "aiScore": 51.0,
+    "aiScore": 50.0,
     "technicalScore": 49.0,
-    "analysisScore": 73,
+    "analysisScore": 72,
     "sentiment": "Bullish",
-    "date": "73"
+    "date": "72"
   },
   {
     "ticker": "TWLO",
